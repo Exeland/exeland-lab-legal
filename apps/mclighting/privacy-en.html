@@ -23,52 +23,32 @@
 
   <main class="main">
     <article class="document">
-      <div class="notice"><strong>DRAFT — NOT AN EFFECTIVE PRIVACY POLICY</strong><br>This template is for review only and must not be submitted to Google Play until approved text and confirmed data practices replace it.</div>
+      <div class="notice"><strong>DRAFT — REVIEW REQUIRED</strong><br>Prepared from reviewed application source. Not yet approved for Google Play; privacy contact, release-specific audit and effective date remain open.</div>
 
       <h1>McLighting Privacy Policy</h1>
-      <p class="meta">
-        Application: McLighting<br>
-        Application ID: <code>com.exelandlab.mclighting</code><br>
-        Document version: 1.0.0 — draft<br>
-        Effective date: <span class="placeholder">Not set — pending approval</span>
-      </p>
-
-      <h2>Developer</h2>
-      <p>McLighting is developed by an individual developer operating under the Exeland Lab brand.</p>
-      <p><strong>Developer legal details:</strong> <span class="placeholder">Pending confirmation; do not publish personal information here until authorized.</span></p>
-
-      <h2>Contact</h2>
-      <p><strong>Privacy questions:</strong> <span class="placeholder">Privacy contact to be added after confirmation.</span></p>
-
-      <h2>Scope</h2>
-      <p>This draft describes the privacy information to be completed for McLighting. It must reflect the app's actual behavior and the approved Google Play Data safety declaration.</p>
-
-      <h2>Data collected</h2>
-      <p><span class="placeholder">Not completed — insert only data categories verified by APP-PRIVACY-001.</span></p>
-
-      <h2>Data use and purpose</h2>
-      <p><span class="placeholder">Not completed — insert only purposes supported by verified app behavior.</span></p>
-
-      <h2>Sharing and disclosure</h2>
-      <p><span class="placeholder">Not completed — do not state whether data is shared until the technical audit is approved.</span></p>
-
-      <h2>Permissions and device data</h2>
-      <p><span class="placeholder">Not completed — list Android permissions and corresponding uses only after verification.</span></p>
-
-      <h2>Data retention</h2>
-      <p><span class="placeholder">Not completed — include verified retention periods and deletion options.</span></p>
-
-      <h2>Security</h2>
-      <p><span class="placeholder">Not completed — describe only confirmed safeguards.</span></p>
-
-      <h2>Your choices and rights</h2>
-      <p><span class="placeholder">Not completed — describe access, correction, deletion, consent withdrawal, and other applicable rights.</span></p>
-
-      <h2>Children's privacy</h2>
-      <p><span class="placeholder">Not completed — classify the intended audience and applicable child-safety requirements.</span></p>
-
-      <h2>Policy changes</h2>
-      <p><span class="placeholder">Not completed — include a change process and effective-date rule.</span></p>
+<p class="meta">Application: McLighting<br>Application ID: <code>com.exelandlab.mclighting</code><br>Document status: Draft for review<br>Effective date: Pending developer approval</p>
+<h2>Developer and contact</h2>
+<p>McLighting is developed by an individual developer under the Exeland Lab brand. The public privacy contact email and any legally required developer identification have not yet been approved for publication.</p>
+<h2>Scope</h2>
+<p>This policy concerns the McLighting Android application, which discovers and controls compatible LED controllers on a network, provides device management and music-reactive lighting, and supports camera-assisted LED mapping and firmware updates. The description below is based on the Android source version reviewed for the December 2026 release and must be reconciled with the exact Google Play app bundle before approval.</p>
+<h2>Information handled by the application</h2>
+<p>Depending on the features you use, the application processes locally: names and network addresses of LED controllers, device identifiers and MAC addresses; saved controller configuration and last-used device; controller login credentials if you choose to remember them; Wi-Fi/network interface details used to find and reach controllers; audio samples used to generate lighting commands; and camera frames used for LED mapping. Android may also maintain app preferences, WebView data and diagnostic logs.</p>
+<h2>How information is used</h2>
+<p>Controller information and network details are used to find devices, establish connections and display device status. Stored credentials are used to reconnect to a controller. Audio from the microphone or eligible device playback is processed to calculate lighting effects. Camera frames are made available locally to the selected controller's web interface for interactive LED mapping. Firmware images can be transferred to a controller when you initiate an update.</p>
+<h2>Network communication and disclosure</h2>
+<p>The application connects to user-selected or discovered controllers on the local network using HTTP and UDP. The controller's web interface may exchange commands, status information, authentication data and camera snapshots with the application. This traffic is not necessarily encrypted; use the application only with controllers and networks you trust. UDP broadcasts may reach multiple compatible devices on the local subnet. The reviewed implementation does not establish a developer-operated service for receiving microphone recordings or camera frames. Any external resources loaded by controller web pages or third-party components must be verified before an unconditional statement about all data transfers can be made.</p>
+<h2>Permissions</h2>
+<p>Internet and network-state access enable discovery and network control. Camera access is used only when you activate camera-assisted LED mapping. Microphone permission is requested to enable microphone-based music lighting. Playback-audio capture, where supported, requires Android's screen/audio-capture authorization. Foreground services and their notifications support an active audio session. You can refuse optional permissions; the related features may then be unavailable.</p>
+<h2>Local storage and retention</h2>
+<p>Saved controllers and settings are stored in the application's private storage until changed, deleted or the app's data is cleared. Remembered controller passwords are encrypted with an Android Keystore AES-GCM key. Backup rules exclude the controller-credentials preference file, while other app data may be eligible for Android's operating-system backup or device transfer. Audio is handled in memory during the active session; the reviewed code does not show a feature for saving microphone or playback recordings. Camera snapshots are held in memory for the active mapping session and are replaced or cleared when the stream ends. System and WebView caches may have separate retention behavior.</p>
+<h2>Security</h2>
+<p>Android application storage and the Android Keystore provide safeguards for locally saved credentials. Local controller connections may use unencrypted HTTP or UDP, so traffic confidentiality depends on your network and controller configuration. No guarantee of absolute security is made.</p>
+<h2>Your choices and deletion</h2>
+<p>You can choose whether to enable camera and microphone features, select controllers, and decide whether to save controller credentials. You can remove saved controller information or clear the application's storage using Android system settings. Uninstalling the app normally removes its local app data, subject to operating-system backup and device-transfer behavior. To ask about privacy or applicable data rights, contact the developer using the privacy contact once confirmed on this page.</p>
+<h2>Children</h2>
+<p>McLighting is intended for users configuring and controlling LED lighting equipment. The declared target age group and any child-related requirements must be verified against the Google Play listing before final publication.</p>
+<h2>Changes</h2>
+<p>This policy may be updated to reflect changed application behavior and legal requirements. The approved version will display an effective date here. Material changes will be described on this page.</p>
     </article>
   </main>
 
